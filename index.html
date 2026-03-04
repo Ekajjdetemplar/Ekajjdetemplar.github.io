@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saydee Salvador | Personal Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+    scroll-behavior:smooth;
+}
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:32px;
+}
+
+nav{
+    background:#111827;
+    text-align:center;
+    padding:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px 15px;
+    font-size:14px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+section{
+    padding:50px 10%;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#1e3a8a;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+
+.gallery{
+    position:relative;
+    max-width:700px;
+    margin:auto;
+}
+
+.gallery img, .gallery video{
+    width:100%;
+    border-radius:10px;
+}
+
+.caption{
+    text-align:center;
+    margin-top:10px;
+    font-size:14px;
+}
+
+button{
+    padding:8px 15px;
+    margin:10px 5px;
+    border:none;
+    background:#1e3a8a;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#2563eb;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#111827;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Saydee Alesana F. Salvador</h1>
+    <p>BSIT Student | Future Graphic Designer & Video Editor | Creative Tech Enthusiast</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">IT Skills</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#references">References</a>
+    <a href="#contact">Contact</a>
+    <a href="#photos">Photos</a>
+    <a href="#videos">Videos</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>Personal Information</h2>
+<div class="card">
+<p>I am Saydee Salvador, a passionate and creative IT student from San Mateo, Rizal. I love technology, music, and serving God through worship ministry. I grew up in a loving Christian family that supports my dreams and education. I am hardworking, detail-oriented, and always eager to learn new skills in programming, design, and multimedia.</p>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2>Educational Background</h2>
+
+<div class="card">
+<b>Elementary:</b> Guitnang Bayan Elementary School <br>
+Address: San Mateo, Rizal <br>
+</div>
+
+<div class="card">
+<b>Senior High School:</b> Our Lady Of Perpetual Succor College <br>
+Address: Concepcion, Marikina City <br>
+</div>
+
+<div class="card">
+<b>College:</b> UST Angelicum College <br>
+Address: Sto. Domingo, Quezon City <br>
+</div>
+
+</section>
+
+<!-- IT SKILLS -->
+<section id="skills">
+<h2>IT Skills</h2>
+<div class="card">
+• HTML <br>
+• C# <br>
+• Basic Python Programming <br>
+• Computer Troubleshooting <br>
+• Video Editing (CapCut / Premiere) <br>
+• Audio Editing <br>
+• Canva Designing <br>
+
+</div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+<h2>Hobbies and Interests</h2>
+<div class="card">
+1. Playing Guitar <br>
+2. Watching Movies <br>
+3. Playing Online Games <br>
+4. Video Editing <br>
+5. Photo Editing <br>
+6. Drawing <br>
+7. Listening to Music <br>
+</div>
+</section>
+
+<!-- REFERENCES -->
+<section id="references">
+<h2>Character References</h2>
+
+<div class="card">
+Rain Kichiro Zafe <br>
+Position: Aeronautical Engineering <br>
+School: PHILSCA <br>
+Address: Manila, Philippines <br>
+</div>
+
+<div class="card">
+Alvin Bondoc <br>
+Position: Pastor <br>
+Church: Yeshua World Harvest Ministry <br>
+Address: Rizal <br>
+</div>
+
+<div class="card">
+Jhonbenedict Carlos <br>
+Position: HRM <br>
+School: PLMAR <br>
+Address: Marikina City <br>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+<div class="card">
+Address: San Mateo, Rizal <br>
+Phone: 09937276835 <br>
+Email: youremail@gmail.com <br>
+Facebook: Alesana Salvador <br>
+Instagram: @syd_detemplar <br>
+</div>
+</section>
+
+<!-- PHOTO GALLERY -->
+<section id="photos">
+<h2>Photo Gallery</h2>
+
+<div class="gallery">
+<img id="photoSlide" src="photo/pic15.jpg">
+<button onclick="prevPhoto()">Prev</button>
+<button onclick="nextPhoto()">Next</button>
+</div>
+</div>
+
+</section>
+
+</section>
+
+<!-- VIDEO GALLERY -->
+<section id="videos">
+<h2>Video Gallery</h2>
+
+<div class="gallery">
+<video id="videoSlide" controls>
+<source src="Video/vid2.mp4" type="video/mp4">
+</video>
+<button onclick="prevVideo()">Prev</button>
+<button onclick="nextVideo()">Next</button>
+</div>
+</div>
+
+</section>
+
+<footer>
+© 2026 Saydee Salvador | Personal Website
+</footer>
+
+<script>
+let photos = [
+"photo/pic1.jpg",
+"photo/pic2.jpg",
+"photo/pic3.jpg",
+"photo/pic4.jpg",
+"photo/pic5.jpg",
+"photo/pic6.jpg",
+"photo/pic7.jpg",
+"photo/pic8.jpg",
+"photo/pic9.jpg",
+"photo/pic10.jpg",
+"photo/pic11.jpg",
+"photo/pic12.jpg",
+"photo/pic13.jpg",
+"photo/pic14.jpg",
+"photo/pic15.jpg"
+];
+
+let photoIndex = 0;
+
+function nextPhoto(){
+photoIndex = (photoIndex + 1) % photos.length;
+document.getElementById("photoSlide").src = photos[photoIndex];
+}
+
+function prevPhoto(){
+photoIndex = (photoIndex - 1 + photos.length) % photos.length;
+document.getElementById("photoSlide").src = photos[photoIndex];
+}
+
+let videos = [
+"Video/vid1.mp4",
+"Video/vid2.mp4"
+];
+
+let videoIndex = 0;
+
+function nextVideo(){
+videoIndex = (videoIndex + 1) % videos.length;
+document.getElementById("videoSlide").src = videos[videoIndex];
+}
+
+function prevVideo(){
+videoIndex = (videoIndex - 1 + videos.length) % videos.length;
+document.getElementById("videoSlide").src = videos[videoIndex];
+}
+</script>
+
+</body>
+</html>
+
+pog+iii
